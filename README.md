@@ -1,5 +1,3 @@
-# 2026-VK-EDU-Web-12-Mazanov-V-IT-Project
-
 Ссылка на miro для удобства: https://miro.com/app/board/uXjVNDx1XzU=/?share_link_id=163517636676
 
 ## HW 1
